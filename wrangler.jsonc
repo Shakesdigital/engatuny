@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "engatuny",
+  "main": ".open-next/worker.js",
+  "upload_source_maps": true,
+  "compatibility_date": "2026-12-07",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://tirmkrxlskdvyxjqpxnx.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRpcm1rcnhsc2tkdnl4anFweG54Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU4NTA2MDcsImV4cCI6MjA5MTQyNjYwN30.8jqn0jrMFOBoT_7zIN4Bsqksm7B3BexWsv2hLD63NqM"
+  }
+}
